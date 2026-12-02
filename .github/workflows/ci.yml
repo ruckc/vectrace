@@ -12,13 +12,13 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@ac1210d031331215121162618799919082743861 # v5.1.0
+      - uses: actions/checkout@v5 # v5.1.0
 
-      - uses: jdx/mise-action@737168748956e5646957846876f0906678662337 # v3.6.3
+      - uses: jdx/mise-action@v3 # v3.6.3
         with:
           install_args: node npm rust github:rustwasm/wasm-pack
 
-      - uses: Swatinem/rust-cache@67639347876b6e1349965e71e3487368906976b6 # v2.9.3
+      - uses: Swatinem/rust-cache@v2 # v2.9.3
         with:
           workspaces: crates/vectrace-wasm
 
@@ -45,7 +45,7 @@ jobs:
       - name: End-to-end tests
         run: npx playwright test
 
-      - uses: actions/upload-artifact@8958111a1d5794315063021d35397073500b06f4 # v4.6.2
+      - uses: actions/upload-artifact@v4 # v4.6.2
         if: failure()
         with:
           name: playwright-report
