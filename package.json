@@ -39,7 +39,7 @@
 		"url": "git+https://github.com/ruckc/vectrace.git"
 	},
 	"dependencies": {
-		"@ruckc/truss-ui": "^1.64.3"
+		"@ruckc/truss-ui": "^1.65.1"
 	},
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
